@@ -394,8 +394,8 @@ function App() {
         <div className="about-103">
           <h2>About Our Men's Wear Website</h2>
           <p>
-            Welcome to our car buying platform. We help customers find the best
-            new and used cars with trusted details, clear pricing, and easy
+            Welcome to our Mens Wear platform. We help customers find the best
+            new dresses and with trusted details, clear pricing, and easy
             booking options.
           </p>
           <p>
